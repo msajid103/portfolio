@@ -7,7 +7,7 @@ import { clean, strip } from "@/lib/utils";
 export const site = {
   name: "Muhammad Sajid",
   shortName: "Sajid",
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com").replace(/\/$/, ""), // TODO: set NEXT_PUBLIC_SITE_URL on Vercel
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://msajid-dev.vercel.app").replace(/\/$/, ""), // change this (or set NEXT_PUBLIC_SITE_URL) when you add a custom domain
   title: "Muhammad Sajid: freelance full-stack developer for SaaS billing, admin panels and AI chat",
   description:
     "Freelance full-stack developer in Islamabad. I fix Stripe billing, build admin panels and ship AI chatbots with LLM tool calling for startups and SaaS teams.",
